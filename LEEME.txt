@@ -1,0 +1,6 @@
+CARPETA DEL PORTAL
+index.html        -> la pagina (textos dentro)
+img/portada.jpg   -> portada original
+img/ep1.jpg ep2.jpg ep3.jpg -> imagenes de cada episodio (sustituibles, mismo nombre)
+audio/            -> aqui van los MP3 con estos nombres EXACTOS:
+                     episodi-1.mp3, episodi-2.mp3, episodi-3.mp3
